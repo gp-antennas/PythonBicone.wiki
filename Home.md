@@ -2,11 +2,9 @@
 
 The most important concept to understanding the code is to understand the python classes. The 2 classes are the `Individual` and `Group` classes. The Individual object holds 2 pieces of data: the chromosome and the fitness. The Group object holds an array of Individual objects. No functions in the Individual class need to be called and no parts of the program create Individual objects. The program only creates Group objects and calls Group functions because the Group class interacts with the Individual class. Below I will outline the functions and constructors for both classes.
 
-`class Individual:`
-
-constructor:
-
-chromosome - An array with all 6 genes for the individual [radius_1, length_1, angle_1, radius_2, length_2, angle_2]
+`class Individual:`<br />
+constructor:<br />
+chromosome - An array with all 6 genes for the individual [radius_1, length_1, angle_1, radius_2, length_2, angle_2]<br />
 fitness - the fitness score of the individual object
 
 `def pass_chromosome(self):`
@@ -21,12 +19,10 @@ creates a chromosome with random genes, the min and max value for each gene is t
 
 ***
 
-`class Group:`
-
-constructor:
-
-group_size - the number of total `Individual` objects in the `Group` object
-individual_array - an array of `Individual` objects
+`class Group:`<br />
+constructor:<br />
+group_size - the number of total `Individual` objects in the `Group` object<br />
+individual_array - an array of `Individual` objects<br />
 number_of_genes - not currently in use but potentially used for more flexibility in adding more genes to the chromosome
 
 `def generate_new_group(self,dict):`
