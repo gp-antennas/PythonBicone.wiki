@@ -8,4 +8,5 @@ This Bicone algorithm uses _roulette_ and _tournament_ as the selection methods.
 2. Single-Point Crossover<br />
 3. Hard cutoffs that can be easily changed<br />
 4. K-way tournament<br />
+5. Single gene mutation
 
