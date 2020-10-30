@@ -4,8 +4,8 @@ The most important concept to understanding the code is to understand the python
 
 `class Individual:`<br />
 constructor:<br />
-chromosome - An array with all 6 genes for the individual [radius_1, length_1, angle_1, radius_2, length_2, angle_2]<br />
-fitness - the fitness score of the individual object
+_chromosome_ - An array with all 6 genes for the individual [radius_1, length_1, angle_1, radius_2, length_2, angle_2]<br />
+_fitness_ - the fitness score of the individual object
 
 `def pass_chromosome(self):`<br />
 passes the chromosome array to the Group class 
@@ -21,9 +21,9 @@ creates a chromosome with random genes, the min and max value for each gene is t
 
 `class Group:`<br />
 constructor:<br />
-group_size - the number of total `Individual` objects in the `Group` object<br />
-individual_array - an array of `Individual` objects<br />
-number_of_genes - not currently in use but potentially used for more flexibility in adding more genes to the chromosome
+_group_size_ - the number of total `Individual` objects in the `Group` object<br />
+_individual_array_ - an array of `Individual` objects<br />
+_number_of_genes_ - not currently in use but potentially used for more flexibility in adding more genes to the chromosome
 
 `def generate_new_group(self,dict):`<br />
 Creates the first group in a new run, it loops for every individual in the input group size (the initial population value). In each iteration of the loop it creates a new Individual object and then calls the Individual class function `generate_chromosome` to give that newly created Individual a random chromosome. The newly created Individual is then appended to the individual_array for the Group.
