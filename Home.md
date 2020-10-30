@@ -19,8 +19,8 @@ creates a chromosome with random genes, the min and max value for each gene is t
 ***
 
 `class Group:`<br />
-_group_size_ - the number of total `Individual` objects in the `Group` object<br />
-_individual_array_ - an array of `Individual` objects<br />
+_group_size_ - the number of total Individual objects in the Group object<br />
+_individual_array_ - an array of Individual objects<br />
 _number_of_genes_ - not currently in use but potentially used for more flexibility in adding more genes to the chromosome
 
 `def generate_new_group(self,dict):`<br />
