@@ -17,6 +17,8 @@ passes the fitness data to the Group class
 creates a chromosome with random genes, the min and max value for each gene is taken from the dictionary `data` in the main function
 
 
+***
+
 `class Group:`
 constructor:
 group_size - the number of total `Individual` objects in the `Group` object
