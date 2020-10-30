@@ -1,5 +1,5 @@
-`def tournament(group, winner_group, data)`<\br>
+`def tournament(group, winner_group, data)`<br />
 This function takes in the current generation (group) and the winners of the tournament are appended to the winner_group. It loops tournament_ratio * group_size amount of times. Each time it compares pool_size number of randomly selected individuals by putting them into an array called chosen_index. The winner variable is set to chosen_index[0] and a loop goes through all of the chosen individuals and changes the winner variable to chosen_index[i] if individual i has a greater fitness score than the current winner. After this loop the individual with the highest fitness score is appended to the winner_group. This continues until it reaches tournament_ratio * group_size runs.
 
-`def roulette(group, winner_group, data):`,<\br>
+`def roulette(group, winner_group, data):`,<br />
 This starts by totaling up the fitness scores of every individual in the current generation (group). Then a number is generated from a uniform distribution (pick) between 0 and the total fitness score. Then we set our current position on the roulette by using the variable _current_ afterwards we keep adding the fitness scores of each individual in the group in order until it is above the randomly generated number. The index that causes the roulette to go over the random number is the one that wins the roulette run and it is appended to the winner_group.
