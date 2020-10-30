@@ -1,4 +1,4 @@
-At the top of the file there is a dictionary variable called data that holds all the variables needed to run the GA.  Putting them all in a dictionary allows the program to pass the entire dictionary into a function rather than having to pass every variable needed. This allows our function calls to be short and more easily readable.<br />
+At the top of the file there is a dictionary variable called data that holds all the variables needed to run the GA.  Putting them all in a dictionary allows the program to pass the entire dictionary into a function rather than having to pass every variable needed. This allows our function calls to be short and more easily readable. You want to run `python BiconeMainFunction.py start` once at the beginning of the bash script then `python BiconeMainFunction.py cont` for all subsequent generations in a run.<br />
 
 If the start argument is given:<br />
 1. Create a new group<br />
